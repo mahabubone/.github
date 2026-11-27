@@ -79,7 +79,7 @@ A passionate full-stack SDE, and linux lover! And, also a writer (_becoming_) by
 ## 📫 Connect with Me
 
 - 📧 **Email:** mahabub.one@yahoo.com
-- 💼 **LinkedIn:** https://www.linkedin.com/in/mahabubone
+- 💼 **LinkedIn:** https://www.linkedin.com/in/mahabub-one
 - 💻 **GitHub:** https://github.com/mahabubone
 - 🧩 **LeetCode:** https://leetcode.com/mahabubone
 
