@@ -34,8 +34,8 @@ A passionate full-stack SDE, and linux lover! And, also a writer (_becoming_) by
 
 ## 🚀 Current Activities
 
-- 🌱 Learning **System Design**, **Modular Monolith** for scale-ready and **Distributed Systems**
-- 💻 Building real-world product e.g. ERP SaaS for SMBs-SMEs
+- 🌱 Learning **System Design**, **Modular Monolith** for scale-ready and **Distributed Systems** and also Golang
+- 💻 Building real-world product e.g. ERP SaaS for SMBs-SMEs etc.
 - 🤝 Looking to collaborate on **Open Source** and **Founding** level developer/engineer role for products,projects etc.
 - 💬 Ask me about **Backend APIs**, **Node.js & TypeScript**, **Database**, and **Linux** etc.
 
@@ -46,14 +46,14 @@ A passionate full-stack SDE, and linux lover! And, also a writer (_becoming_) by
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=typescript,python,c,java" />
+<img src="https://skillicons.dev/icons?i=typescript,python,c,go" />
 </p>
 
 
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=vite,react,tailwind,angular,electron,svelte,astro" />
+<img src="https://skillicons.dev/icons?i=vite,react,tailwind,angular,electron,astro" />
 </p>
 
 ### Backend
@@ -65,7 +65,7 @@ A passionate full-stack SDE, and linux lover! And, also a writer (_becoming_) by
 ### Database & MQs
 
 <p>
-<img src="https://skillicons.dev/icons?i=postgresql,redis,sqlite,mongodb,rabbitmq" />
+<img src="https://skillicons.dev/icons?i=postgresql,redis,sqlite,mongodb,rabbitmq,mqtt" />
 </p>
 
 ### Tools & Others
