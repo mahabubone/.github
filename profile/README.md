@@ -1,13 +1,13 @@
 <div align="center">
 
-# Mahabub Alam
+# Mohammad Mahabub A.
 
 **Software Engineer | Linux & TypeScript Enthusiast | PostgreSQL · React · NestJS**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mahabubone.netlify.app-0F172A?style=for-the-badge&logo=astro&logoColor=white)](https://mahabubone.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mahabub--one-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahabub-one/)
 [![GitHub](https://img.shields.io/badge/GitHub-mahabubone-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahabubone)
-[![Email](https://img.shields.io/badge/Email-mahabub.one%40yahoo.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahabub.one@yahoo.com)
+[![Contact](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahabub.one@yahoo.com)
 
 </div>
 
@@ -22,8 +22,8 @@ Backend-first **full-stack software engineer** working with **TypeScript, Node.j
 ## Selected Work
 
 - **[ForgeERP](https://github.com/mahabubone/forgeerp)** — Manufacturing-first ERP portfolio demo: procurement → inventory → production → sales → double-entry finance → audit trail, with 600+ automated tests. [Live demo](https://forgerp-demo.netlify.app)
-- **[ZipZap](https://github.com/mahabubone/zipzap)** — Event-driven logistics operating system: modular monolith, transactional outbox, schema-per-module PostgreSQL, append-only COD ledger, and five surfaces reading one event stream.
 - **[tsbouncer](https://github.com/mahabubone/tsbouncer)** — Open-source authorization kernel for TypeScript/JS ESM apps, returning explainable allow/deny decisions over pluggable storage.
+- **[ZipZap](https://github.com/mahabubone/zipzap)** — Event-driven logistics operating system: modular monolith, transactional outbox, schema-per-module PostgreSQL, append-only COD ledger, and five surfaces reading one event stream.
 
 More projects, writing, and the full CV: **[mahabubone.netlify.app](https://mahabubone.netlify.app)**
 
@@ -77,7 +77,7 @@ More projects, writing, and the full CV: **[mahabubone.netlify.app](https://maha
 
 ## Connect
 
-- **Email:** [mahabub.one@yahoo.com](mailto:mahabub.one@yahoo.com)
+- **Email:** [Get in touch](mailto:mahabub.one@yahoo.com)
 - **Portfolio:** [mahabubone.netlify.app](https://mahabubone.netlify.app)
 - **LinkedIn:** [linkedin.com/in/mahabub-one](https://www.linkedin.com/in/mahabub-one/)
 - **GitHub:** [github.com/mahabubone](https://github.com/mahabubone)
